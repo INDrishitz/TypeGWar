@@ -1,0 +1,2 @@
+ten day project
+make a way to connect two different devices in a single pygame and allow them to attack each other using text
